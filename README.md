@@ -33,7 +33,7 @@ Then make an account and log in.
 | `load_data.py` | copies the data into the database |
 | `main.py` | home page: register and log in |
 | `pages/` | Data, Dashboard and Manage pages |
-| `app_model/` | database, users, records and login state |
+| `app_model/` | database, users, records, login state and the `CountryStats` class |
 | `tests/` | automatic tests |
 
 ## Tests
@@ -42,8 +42,8 @@ Then make an account and log in.
 python -m pytest
 ```
 
-They test the data cleaning, no internet, login and the database.
+They test the data cleaning, no internet, login, the database and `CountryStats`.
 
 ## AI use
 
-I used AI (Claude) to help put together and fix the lab code, set up the tests and write this README.
+I used ai for the errors to find out what i did wrong .
